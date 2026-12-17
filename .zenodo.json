@@ -1,0 +1,32 @@
+{
+  "title": "Ring puckering analysis (Cremer–Pople) for Mercury",
+  "upload_type": "software",
+  "description": "Python script for Mercury (CCDC) that finds every 5- and 6-membered ring in the open crystal structure and computes its Cremer–Pople puckering parameters (Q, θ, φ) with the closest canonical conformation, shown as a report in Mercury.",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Rousselin, Yoann",
+      "orcid": "0000-0002-6702-1303",
+      "affiliation": "Institut de Chimie Moléculaire de l'Université de Bourgogne (ICMUB, UMR 6302 CNRS), Université Bourgogne Europe, Dijon, France"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "crystallography",
+    "Mercury",
+    "CCDC",
+    "ring puckering",
+    "Cremer-Pople",
+    "conformation",
+    "Python"
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/yrousselin/mercury-ring-puckering",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
