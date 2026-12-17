@@ -1,5 +1,7 @@
 # Analyse de la conformation des cycles (Cremer–Pople) pour Mercury
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333643.svg)](https://doi.org/10.5281/zenodo.25333643)
+
 *[English version: README.md](README.md)*
 
 Script Python pour **Mercury** (CCDC). Il repère tous les cycles de 5 et 6 atomes de la structure ouverte et calcule leurs **paramètres de plissement de Cremer–Pople**. Les résultats s'affichent sous forme de rapport directement dans Mercury.
@@ -46,6 +48,15 @@ Les étapes sont les mêmes sur **macOS** et **Windows**.
 
 - Seuls les cycles de 5 et 6 atomes sont analysés.
 - Pour les cycles à 6 atomes, le nom de la conformation est celui de la forme de référence *la plus proche* sur la sphère de Cremer–Pople. C'est une convention de classement, pas une frontière définie par Cremer et Pople.
+
+
+## Comment citer
+
+Si vous utilisez cet outil dans vos travaux, merci de le citer :
+
+> Rousselin, Y. (2026). *Ring puckering analysis (Cremer–Pople) for Mercury* (version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25333643
+
+Ce DOI renvoie toujours vers la dernière version ; chaque version a aussi son propre DOI sur Zenodo. Le bouton **Cite this repository** de GitHub donne la même référence aux formats APA et BibTeX.
 
 ## Crédits et références
 

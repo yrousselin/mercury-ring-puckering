@@ -1,5 +1,7 @@
 # Ring puckering analysis (Cremer–Pople) for Mercury
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333643.svg)](https://doi.org/10.5281/zenodo.25333643)
+
 *[Version française : LISEZMOI.md](LISEZMOI.md)*
 
 A Python script for **Mercury** (CCDC) that finds every 5- and 6-membered ring in the structure you have open and computes its **Cremer–Pople puckering parameters**. The results appear as a report directly in Mercury.
@@ -46,6 +48,15 @@ The steps are the same on **macOS** and **Windows**.
 
 - Only 5- and 6-membered rings are analysed.
 - For 6-membered rings, the conformation name is the *closest* reference form on the Cremer–Pople sphere. This is a classification convention, not a sharp boundary defined by Cremer and Pople.
+
+
+## How to cite
+
+If you use this tool in your work, please cite it:
+
+> Rousselin, Y. (2026). *Ring puckering analysis (Cremer–Pople) for Mercury* (version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25333643
+
+This DOI always points to the latest version; each release also has its own DOI on Zenodo. The **Cite this repository** button on GitHub gives the same reference in APA and BibTeX formats.
 
 ## Credits and references
 
